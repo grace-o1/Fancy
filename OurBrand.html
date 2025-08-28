@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:image" content="./openimage.png">
+    <title>OurBrand</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/style2.css">
+    <link rel="stylesheet" href="./css/css2.css">
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <div class="header-left">
+                <a href="index.html">
+                    <img src="./fancy.svg" alt="fancy logo">
+                </a>
+                <div class="divider"></div>
+                <a href="index.html" class="home hide-mobile">Home</a>
+
+            </div>
+            <nav>
+                <a href="#" class="menu-open hide-desktop">
+                    <img src="./menu.svg" alt="Open-menu">
+                </a>
+                <ul>
+                    <li>
+                        <a href="#" class="menu-close">
+                            <img src="./close.svg" alt="Close-menu">
+                        </a>
+                    </li>
+                        <li><a href="OurBrand.html">Our Brand</a></li>
+                        <li><a href="Store.html">Store</a></li>
+                        <li><a href="New.html">New</a></li>
+                        <li><a href="FAQ.html">FAQ</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+    <main>
+            <h1>We can make  <br> Everything</h1>
+            <p class="subhead">our brand is make sure possible reality <br> and make smile. <br><br>Together make the world and crash the world!</p>
+    <div class="container">
+        <div class="bag">
+            <img src="./image.png" class="image01" alt="bag">
+            <div class="inner-circle"></div>
+            <div class="inner-circle2"></div>
+        </div>
+    </div>
+    </main>
+    <script>
+        const menu = document.querySelector('nav ul');
+        const menuBtn = document.querySelector('.menu-open');
+        const CloseBtn = document.querySelector('.menu-close');
+
+        menuBtn.addEventListener('click', () => {
+            menu.classList.add('open')
+        })
+
+        CloseBtn.addEventListener('click', () => {
+            menu.classList.remove('open')
+        })
+    </script>
+</body>
+</html>

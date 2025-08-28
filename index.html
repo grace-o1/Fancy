@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="eunhye">
+    <meta data="2025.08.25">
+    <meta property="og:image" content="./openimage.png">
+    <title>Fancy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="./css/css2.css">
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <div class="header-left">
+                <a href="index.html">
+                    <img src="./fancy.svg" alt="fancy logo">
+                </a>
+                <div class="divider"></div>
+                <a href="index.html" class="home hide-mobile">Home</a>
+
+            </div>
+            <nav>
+                <a href="#" class="menu-open hide-desktop">
+                    <img src="./menu.svg" alt="Open-menu">
+                </a>
+                <ul>
+                    <li>
+                        <a href="#" class="menu-close">
+                            <img src="./close.svg" alt="Close-menu">
+                        </a>
+                    </li>
+                        <li><a href="OurBrand.html" class="c1">Our Brand</a></li>
+                        <li><a href="Store.html" class="c2">Store</a></li>
+                        <li><a href="New.html" class="c3">New</a></li>
+                        <li><a href="FAQ.html" class="c4">FAQ</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>We can make  <br> Everything</h1>
+            <p class="subhead">...our brand is make sure possible reality <br> and make smile. together make the world <br> and crash the world!</p>
+            <a href="Store.html" class="primary-cta">Get Everything</a>
+        </main>
+
+        <div class="bag-container">
+            <div class="bag">
+                <img src="./image.png" class="bag-1" alt="bag image">
+                <div class="inner-circle"></div>
+                <div class="outer-circle"></div>
+            </div>
+        </div>
+    </div>    
+
+    <script>
+        const menu = document.querySelector('nav ul');
+        const menuBtn = document.querySelector('.menu-open');
+        const CloseBtn = document.querySelector('.menu-close');
+
+        menuBtn.addEventListener('click', () => {
+            menu.classList.add('open')
+        })
+
+        CloseBtn.addEventListener('click', () => {
+            menu.classList.remove('open')
+        })
+        
+        </script>
+
+
+
+</body>
+</html>

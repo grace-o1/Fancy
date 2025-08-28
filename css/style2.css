@@ -1,0 +1,60 @@
+h1 {
+  position: absolute;
+  text-align: left;
+  margin-left: 23rem;
+  margin-top: 15rem;
+  z-index: 10;
+}
+
+p {
+  position: absolute;
+  text-align: left;
+  margin-left: 23rem;
+  margin-top: 35rem;
+  z-index: 9;
+}
+
+.image01 {
+  position: relative;
+  top: 25%;
+  margin-left: -20%;
+  z-index: 5;
+}
+
+.inner-circle {
+    position: relative;
+    background: #FFEDC4;
+    width: 100px;
+    height: 100px;
+    margin-top: 15%;
+    margin-left: -50%;
+    z-index: 1;
+  }
+
+.inner-circle2 {
+  position: relative;
+    background: #FFEDC4;
+    opacity: 50%;
+    width: 500px;
+    height: 500px;
+    margin-left: 180%;
+    border-radius: 50%;
+    z-index: 1;
+  }
+
+  @media (min-width: 344px) {
+    .image01 {
+      width: 5%
+    }
+    h1 {
+      font-size: 3em;
+      margin-left: 7rem;
+      margin-top: 45%;
+    }
+
+    p {
+      font-size: 1.5em;
+      margin-left: 7rem;
+      margin-top: 115%;
+    }
+  }

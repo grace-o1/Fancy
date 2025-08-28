@@ -1,0 +1,70 @@
+
+h1 {
+    position: relative;
+    top: -90px;
+    font-size: 55px;
+}
+
+em {
+    position: relative;
+    top: -125px;
+    left: 70px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.p1 {
+    position: relative;
+    top: 55px;
+    left: 80px;
+    font-size: .8rem;
+}
+
+
+.p2 {
+    position: relative;
+    top: 115px;
+    left: 130px;
+    font-size: .8rem;
+    color: #D59500;
+}
+
+
+.p3 {
+    position: relative;
+    top: 165px;
+    left: 80px;
+    font-size: .8rem;
+}
+
+.quote1, .quote2, .quote3 {
+    position: relative;
+    width: 10%;
+}
+
+.q1 {top: 150px; left: 5%;}
+.q2 {top: 350px; left: 5%;}
+.q3 {top: 550px; left: -17%;}
+
+.image001 {
+    position: relative;
+    width: 45%;
+    top: -105px;
+    margin-left: 30%;
+}
+
+.inner-circle {
+    position: relative;
+    background: #FFEDC4;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin-top: -115%;
+    margin-left: 7%;
+    z-index: -5;
+  }
+
+  @media (min-width: 344px) {
+
+
+  }

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:image" content="./openimage.png">
+    <title>New</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style5.css">
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <div class="header-left">
+                <a href="index.html">
+                    <img src="./fancy.svg" alt="fancy logo">
+                </a>
+                <div class="divider"></div>
+                <a href="index.html" class="home hide-mobile">Home</a>
+
+            </div>
+            <nav>
+                <a href="#" class="menu-open hide-desktop">
+                    <img src="./menu.svg" alt="Open-menu">
+                </a>
+                <ul>
+                    <li>
+                        <a href="#" class="menu-close">
+                            <img src="./close.svg" alt="Close-menu">
+                        </a>
+                    </li>
+                        <li><a href="OurBrand.html">Our Brand</a></li>
+                        <li><a href="Store.html">Store</a></li>
+                        <li><a href="New.html">New</a></li>
+                        <li><a href="FAQ.html">FAQ</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+    <main>
+            <h1>FAQ</h1>
+            <em>what is object quality?<br> object is get scratched </em>
+            <div class="container">
+                <div class="human">
+                    <img src="./image_copy.png" class="image001" alt="human">
+                    <div class="inner-circle"></div>
+                    <div class="inner-circle2"></div>
+                </div>
+            </div>
+            
+            <div class="container">
+                <img src="./quote.svg" class="quote1 q1" alt="quote1">
+                <img src="./quote2.svg" class="quote2 q2" alt="quote2">
+                <img src="./quote.svg" class="quote3 q3" alt="quote1">
+                
+                <p class="p1">
+                    I’ve never this brand is <br>very quality object.<br>
+                    The Object is <br>very new option and clear.<br>
+                    important object is <br>very meaningful and refresh.<br>
+                    caution is a little bit expensive.<br>
+                </p>
+
+                <p class="p2">
+                    the answer is object have <br>quality anytime weather <br>like cloudy, sunny, <br>etc...anywhere! have a nice <br>day have a nice <br>day have a nice day have a <br>nice day have a nice day
+                </p>
+
+                <p class="p3">
+                    I’ve never this brand is <br>very quality object.<br>
+                    The Object is <br>very new option and clear.<br>
+                    important object is <br>very meaningful and refresh.<br>
+                    caution is a little bit expensive.<br>
+                </p>
+            </div>
+    </main>
+    <script>
+        
+        const menu = document.querySelector('nav ul');
+        const menuBtn = document.querySelector('.menu-open');
+        const CloseBtn = document.querySelector('.menu-close');
+
+        menuBtn.addEventListener('click', () => {
+            menu.classList.add('open')
+        })
+
+        CloseBtn.addEventListener('click', () => {
+            menu.classList.remove('open')
+        })
+    </script>
+</body>
+</html>

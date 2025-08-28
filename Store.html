@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:image" content="./openimage.png">
+    <title>Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style3.css">
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <div class="header-left">
+                <a href="index.html">
+                    <img src="./fancy.svg" alt="fancy logo">
+                </a>
+                <div class="divider"></div>
+                <a href="index.html" class="home hide-mobile">Home</a>
+
+            </div>
+            <nav>
+                <a href="#" class="menu-open hide-desktop">
+                    <img src="./menu.svg" alt="Open-menu">
+                </a>
+                <ul>
+                    <li>
+                        <a href="#" class="menu-close">
+                            <img src="./close.svg" alt="Close-menu">
+                        </a>
+                    </li>
+                        <li><a href="OurBrand.html" class="menu-ourbrand">Our Brand</a></li>
+                        <li><a href="Store.html" class="menu-store">Store</a></li>
+                        <li><a href="New.html" class="menu-new">New</a></li>
+                        <li><a href="FAQ.html" class="menu-faq">FAQ</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+    <main>
+            <h1>You can  <br>purchase <br> <strong>2</strong> Choices</h1>
+            <p>our brand is  <br>make small object. <br> So You can  <br>Purchase 2 Object. <br>But 2 Object is  <br>best quality.</p>
+            <div class="container">
+                <div class="bag">
+                    <img src="./image.png" class="i1" alt="bag">
+                    <img src="./image2.png" class="i2" alt="bag2">
+                    <div class="inner-circle1"></div>
+                    <div class="inner-circle2"></div>
+                </div>
+            </div>
+            <a href="#" class="primary-cta">add+</a>
+            <a href="#" class="primary-cta2">add+</a>
+    </main>
+    <script>
+        
+        const menu = document.querySelector('nav ul');
+        const menuBtn = document.querySelector('.menu-open');
+        const CloseBtn = document.querySelector('.menu-close');
+
+        menuBtn.addEventListener('click', () => {
+            menu.classList.add('open')
+        })
+
+        CloseBtn.addEventListener('click', () => {
+            menu.classList.remove('open')
+        })
+    </script>
+
+</body>
+</html>

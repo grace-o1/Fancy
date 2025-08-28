@@ -1,0 +1,68 @@
+h1 {
+    position: relative;
+    top: 400px;
+    left: 400px;
+    z-index: 999;
+}
+
+p {
+    position: relative;
+    top: 400px;
+    left: 400px;
+}
+
+.inner-circle {
+    position: relative;
+    background: #FFEDC4;
+    width: 100px;
+    height: 100px;
+    margin-top: -20%;
+    margin-left: 25%;
+    z-index: 5;
+  }
+
+  .inner-circle2 {
+    position: relative;
+    background: #FFEDC4;
+    opacity: 50%;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    top: -65%;
+    margin-left: 45%;
+    z-index: -5;
+  }
+
+.image_1 {
+    position: absolute;
+    width: 50%;
+    top: -70%;
+    margin-left: 45%;
+    z-index: 999;
+}
+
+@media (min-width: 344px) {
+  .image_1 {
+    top: -38%;
+    margin-left: 2%;
+  }
+  .inner-circle {
+    margin-top: -90%;
+    margin-left: 1%;
+  }
+
+  h1 {
+    text-align: left;
+    top: 555px;
+    left: 30px;
+    font-size: 3em;
+  }
+
+  p {
+    top: 555px;
+    left: 30px;
+    text-align: left;
+    font-size: 1em;
+    padding: 0 0 200px 0;
+  }
+}
